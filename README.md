@@ -14,7 +14,8 @@ The chart you see in our demo is **real.** It's from the Oncology Unit of Delta 
 
 ## What BioVault Does
 
-BioVault is a production-ready clinical document intelligence platform that:
+BioVault reads the handwriting that kills patients — turning illegible chemo charts from emerging market hospitals into validated, ICD-10 coded, FHIR-structured clinical data before a nurse makes a fatal dosing error.
+BioVault is a clinical document intelligence platform that:
 
 1. **Extracts** structured data from handwritten chemotherapy charts using multimodal AI vision
 2. **Standardizes** drug names, maps ICD-10 codes, and normalizes dose records
